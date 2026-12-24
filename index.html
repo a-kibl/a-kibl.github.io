@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Алексей, рилсы и сайты для бизнеса в Минске</title>
+<meta name="description" content="Рилсы и сайты для бизнеса в Минске: съёмка, монтаж, графика и сайт под вашу задачу.">
+<!-- Если адрес сайта другой, замените его в двух строках ниже -->
+<meta property="og:url" content="https://a-kibl.github.io/">
+<meta property="og:image" content="https://a-kibl.github.io/media/preview.jpg">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Рилсы и сайты для бизнеса">
+<meta property="og:description" content="Алексей, Минск. Съёмка, монтаж, графика и сайты под задачу заказчика.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%231C2230'/><rect x='15' width='3' height='32' fill='%23E5352B'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sofia+Sans:wght@400;600&family=Sofia+Sans+Extra+Condensed:wght@700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --desk:#E4E8EB; --panel:#D2D8DD; --ink:#1C2230; --soft:#4C5565; --head:#E5352B; --blue:#1726EB; --white:#fff;
+  --display:"Sofia Sans Extra Condensed","Arial Narrow",sans-serif;
+  --text:"Sofia Sans",system-ui,sans-serif;
+  --pad:clamp(20px,4vw,56px);
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--desk);color:var(--ink);font:400 18px/1.5 var(--text)}
+a{color:inherit}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;touch-action:manipulation}
+:focus-visible{outline:3px solid var(--head);outline-offset:3px}
+.wrap{max-width:1400px;margin-inline:auto;padding-inline:var(--pad)}
+h1,h2,h3{font-family:var(--display);font-weight:800;line-height:.92;text-wrap:balance}
+h2{font-size:clamp(44px,6vw,84px)}
+.btn{display:inline-flex;align-items:center;min-height:52px;padding:0 26px;background:var(--ink);color:var(--white);font-weight:600;text-decoration:none;border-radius:4px}
+@media(hover:hover){.btn:hover{background:var(--head)}}
+
+/* шапка */
+.top{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-block:18px}
+.top b{font-weight:600}
+.top nav{display:flex;gap:clamp(16px,2.4vw,34px)}
+.top nav a{text-decoration:none;padding-block:10px}
+@media(hover:hover){.top nav a:hover{text-decoration:underline;text-underline-offset:5px}}
+
+/* первый экран */
+.hero{display:grid;grid-template-columns:1fr auto;gap:clamp(24px,5vw,80px);align-items:end;padding-top:12px}
+.hero h1{font-size:clamp(68px,11.4vw,176px);letter-spacing:-.01em}
+.hero p{max-width:34em;margin:26px 0 30px;font-size:clamp(18px,1.5vw,21px);color:var(--soft)}
+.monitor{position:relative;height:min(58vh,560px);min-height:400px;aspect-ratio:9/16;background:var(--ink);overflow:hidden;border-radius:4px}
+.monitor video{width:100%;height:100%;object-fit:cover;display:block}
+.monitor .ctl{position:absolute;inset:auto 0 0;display:flex;justify-content:space-between;padding:10px}
+.ctl button{min-height:44px;padding:0 14px;background:rgba(28,34,48,.82);color:var(--white);font-size:15px;font-weight:600;border-radius:4px}
+
+/* таймлайн */
+.timeline{margin-top:30px}
+.now{display:flex;justify-content:space-between;gap:20px;font-size:16px;margin-bottom:10px;font-variant-numeric:tabular-nums}
+.now b{font-weight:600}
+.track{position:relative;display:flex;gap:3px;padding-block:8px;background:var(--panel);cursor:pointer;touch-action:pan-y}
+.clip{flex:var(--s) 1 0;min-width:0;text-align:left;padding:0;overflow:hidden;background:var(--c);color:var(--t);border-radius:3px}
+.clip i{display:block;height:clamp(64px,8vw,104px);background:var(--img) left/auto 100% repeat-x}
+.clip span{display:block;padding:6px 10px;font-size:15px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-height:34px}
+.playhead{position:absolute;top:0;bottom:0;left:0;width:3px;margin-left:-1px;background:var(--head);pointer-events:none;will-change:transform}
+.playhead::before{content:"";position:absolute;top:0;left:-6px;border:7.5px solid transparent;border-top:11px solid var(--head);border-bottom:0}
+
+/* работы */
+section{padding-block:clamp(72px,10vw,140px) 0}
+.works{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(16px,2vw,28px);margin-top:44px}
+.reel{position:relative;aspect-ratio:9/16;background:var(--ink);overflow:hidden;border-radius:4px}
+.reel video{width:100%;height:100%;object-fit:cover;display:block}
+.reel .play{position:absolute;inset:0;width:100%;display:flex;align-items:flex-end;padding:14px}
+.reel .play span{min-height:44px;display:inline-flex;align-items:center;gap:10px;padding:0 16px;background:var(--white);color:var(--ink);font-weight:600;font-size:16px;border-radius:4px}
+.reel .play span::before{content:"";border:6px solid transparent;border-left:10px solid var(--head);border-right:0}
+.reel.on .play{display:none}
+.work h3{font-size:34px;margin:18px 0 8px}
+.work p{color:var(--soft);font-size:17px}
+
+/* прачечная */
+.case{background:var(--blue);color:var(--white);margin-top:clamp(72px,10vw,140px);padding-block:clamp(56px,8vw,110px)}
+.case .intro{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,80px)}
+.case p{max-width:34em;font-size:19px}
+.case p+p{margin-top:14px}
+.case .row{display:flex;gap:clamp(14px,2vw,28px);margin-top:clamp(36px,5vw,64px)}
+.shot{flex:1.6 1 0;min-width:0;border-radius:4px;overflow:hidden}
+.shot img{display:block;width:100%;height:100%;object-fit:cover}
+.case .reel{flex:.5625 1 0;min-width:0}
+.case .btn{background:var(--white);color:var(--ink);margin-top:30px}
+.todo{display:inline-block;margin-top:30px;padding:12px 18px;border:2px dashed currentColor;border-radius:4px;font-weight:600}
+
+/* услуги и порядок */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(40px,7vw,110px)}
+.list{list-style:none;padding:0;margin-top:36px}
+.list li{padding-block:18px}
+.list li+li{border-top:2px solid var(--panel)}
+.list h3{font-size:36px;margin-bottom:6px}
+.list p{color:var(--soft)}
+ol.list{counter-reset:n}
+ol.list li{counter-increment:n;display:grid;grid-template-columns:52px 1fr}
+ol.list li::before{content:counter(n);font:800 36px/.92 var(--display);color:var(--head)}
+
+/* контакты */
+.contact{padding-bottom:clamp(64px,8vw,110px)}
+.contact h2{font-size:clamp(56px,10vw,150px)}
+.contact p{max-width:34em;margin-top:22px;color:var(--soft);font-size:19px}
+.links{display:flex;flex-wrap:wrap;gap:14px}
+.links .btn{margin-top:30px}
+
+@media(max-width:900px){
+  .hero{grid-template-columns:1fr;gap:28px}
+  .monitor{height:auto;min-height:0;width:min(100%,360px);justify-self:center}
+  .hero h1{font-size:clamp(64px,20vw,120px)}
+  .works{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:calc(var(--pad)*-1);padding-inline:var(--pad);scroll-padding-inline:var(--pad)}
+  .work{flex:0 0 min(72vw,320px);scroll-snap-align:start}
+  .case .intro,.split{grid-template-columns:1fr}
+  .case .row{flex-wrap:wrap}
+  .shot{flex:1 0 100%}
+  .top nav a:not(:last-child){display:none}
+}
+@media(max-width:600px){.clip span{display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header class="wrap top">
+  <b>Алексей, Минск</b>
+  <nav aria-label="Разделы"><a href="#works">Работы</a><a href="#services">Услуги</a><a href="#contact">Написать</a></nav>
+</header>
+
+<main>
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <h1>Рилсы и сайты для бизнеса</h1>
+      <p>Снимаю и монтирую видео, делаю графику и субтитры. Собираю сайты под задачу заказчика.</p>
+      <a class="btn" href="#contact">Обсудить проект</a>
+    </div>
+    <div class="monitor">
+      <video id="screen" muted playsinline preload="auto" poster="media/brows.jpg" aria-label="Просмотр работ"></video>
+      <div class="ctl"><button id="pp" type="button">Смотреть</button><button id="snd" type="button">Включить звук</button></div>
+    </div>
+  </div>
+
+  <div class="timeline">
+    <div class="now"><b id="nowName">Студия бровей</b><span id="nowTime">0:00</span></div>
+    <div class="track" id="track">
+      <button class="clip" type="button" style="--s:17;--c:#56635A;--t:#fff;--img:url(media/brows-strip.jpg)"><i></i><span>Студия бровей</span></button>
+      <button class="clip" type="button" style="--s:35;--c:#F0EE7A;--t:#1C2230;--img:url(media/transfer-strip.jpg)"><i></i><span>Трансфер в Литву и Польшу</span></button>
+      <button class="clip" type="button" style="--s:59.2;--c:#1D4C16;--t:#fff;--img:url(media/expert-strip.jpg)"><i></i><span>Бухгалтерские услуги</span></button>
+      <button class="clip" type="button" style="--s:18.8;--c:#1726EB;--t:#fff;--img:url(media/laundry-strip.jpg)"><i></i><span>Прачечная</span></button>
+      <div class="playhead" id="head"></div>
+    </div>
+  </div>
+</div>
+
+<section id="works" class="wrap">
+  <h2>Работы</h2>
+  <div class="works">
+    <article class="work">
+      <div class="reel" data-src="brows" data-name="Студия бровей"></div>
+      <h3>Студия бровей</h3>
+      <p>Процесс и результат за 17 секунд: крупные планы, экран из трёх частей, спокойный цвет.</p>
+    </article>
+    <article class="work">
+      <div class="reel" data-src="transfer" data-name="Трансфер"></div>
+      <h3>Трансфер в Литву и Польшу</h3>
+      <p>Реклама услуги. Маршрут рисуется на экране, удобства показаны иконками, в конце призыв оставить заявку.</p>
+    </article>
+    <article class="work">
+      <div class="reel" data-src="expert" data-name="Бухгалтерские услуги"></div>
+      <h3>Бухгалтерские услуги</h3>
+      <p>Эксперт говорит на камеру. Смена планов держит внимание, субтитры выделяют главную мысль.</p>
+    </article>
+    <article class="work">
+      <div class="reel" data-src="laundry" data-name="Прачечная"></div>
+      <h3>Прачечная «Стирай сам»</h3>
+      <p>Крупный текст в фирменном синем: ролик понятен даже без звука.</p>
+    </article>
+  </div>
+</section>
+
+<div class="case">
+  <div class="wrap">
+    <div class="intro">
+      <h2>Ролики и сайт в одном стиле</h2>
+      <div>
+        <p>Для прачечной «Стирай сам» в Минск-Мире я сделал серию рилсов и сайт. Синий цвет, крупный шрифт и тон везде одни, поэтому реклама и сайт выглядят как одно целое.</p>
+        <p>На сайте можно сразу посчитать стоимость стирки, узнать часы работы и адрес.</p>
+        <div id="site"></div>
+      </div>
+    </div>
+    <div class="row">
+      <a class="shot" href="https://stiraysam.by/" target="_blank" rel="noopener"><img src="media/laundry-site.jpg" width="1280" height="800" loading="lazy" alt="Главный экран сайта прачечной «Стирай сам»"></a>
+      <div class="reel" data-src="laundry-inside" data-name="Прачечная внутри"></div>
+      <div class="reel" data-src="laundry-care" data-name="Чем стираем"></div>
+    </div>
+  </div>
+</div>
+
+<section id="services" class="wrap split">
+  <div>
+    <h2>Чем помогу</h2>
+    <ul class="list">
+      <li><h3>Монтаж</h3><p>Рилсы и короткие видео из вашего или снятого мной материала.</p></li>
+      <li><h3>Съёмка</h3><p>Процесс, интерьер, товар или эксперт на камеру.</p></li>
+      <li><h3>Графика</h3><p>Субтитры, титры, иконки и анимация в стиле вашего бренда.</p></li>
+      <li><h3>Сайт</h3><p>Страница под вашу задачу, если вести людей из рекламы пока некуда.</p></li>
+    </ul>
+  </div>
+  <div>
+    <h2>Как работаем</h2>
+    <ol class="list">
+      <li><div><h3>Обсуждаем задачу</h3><p>Кому ролик, где он выйдет и что зритель должен сделать после просмотра.</p></div></li>
+      <li><div><h3>Собираем материал</h3><p>Присылаете своё видео или договариваемся о съёмке.</p></div></li>
+      <li><div><h3>Смотрим черновик</h3><p>Показываю первую версию, вы говорите, что поправить.</p></div></li>
+      <li><div><h3>Забираете готовое</h3><p>Отдаю файл, который можно сразу публиковать.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<section id="contact" class="wrap contact">
+  <h2>Расскажите, что нужно сделать</h2>
+  <p>Напишите пару слов о вашем деле и пришлите пример ролика или сайта, который нравится.</p>
+  <div class="links" id="links"></div>
+</section>
+</main>
+
+<script>
+/* ===== Сюда вписать контакты ===== */
+const CONTACTS = {
+  instagram: "a_kibl",   // имя аккаунта без @
+  phone: "+375 29 373-71-99",       // например +375 29 000-00-00
+  laundrySite: "https://stiraysam.by/"  // адрес сайта прачечной, начиная с https://
+};
+
+const $ = id => document.getElementById(id);
+function link(box, text, href, todo){
+  const el = document.createElement(href ? "a" : "span");
+  el.className = href ? "btn" : "todo"; el.textContent = href ? text : todo;
+  if(href){ el.href = href; if(href.startsWith("http")){ el.target = "_blank"; el.rel = "noopener"; } }
+  box.append(el);
+}
+link($("links"), "Написать в Instagram", CONTACTS.instagram && "https://instagram.com/" + CONTACTS.instagram, "Здесь будет Instagram");
+link($("links"), CONTACTS.phone, CONTACTS.phone && "tel:" + CONTACTS.phone.replace(/[^+\d]/g, ""), "Здесь будет телефон");
+link($("site"), "Открыть сайт прачечной", CONTACTS.laundrySite, "Здесь будет ссылка на сайт");
+
+/* Таймлайн первого экрана: ролики идут подряд, как в монтажной программе */
+const clips = [
+  {src:"brows", name:"Студия бровей", d:17},
+  {src:"transfer", name:"Трансфер в Литву и Польшу", d:35},
+  {src:"expert", name:"Бухгалтерские услуги", d:59.2},
+  {src:"laundry", name:"Прачечная «Стирай сам»", d:18.8}
+];
+const screen_ = $("screen"), track = $("track"), els = [...track.querySelectorAll(".clip")];
+let cur = -1, wanted = false;
+const fmt = s => Math.floor(s/60) + ":" + String(Math.floor(s%60)).padStart(2,"0");
+function load(i, at = 0){
+  if(i !== cur){
+    cur = i; screen_.poster = "media/" + clips[i].src + ".jpg"; screen_.src = "media/" + clips[i].src + ".mp4";
+    $("nowName").textContent = clips[i].name;
+    els.forEach((e, n) => e.setAttribute("aria-current", n === i));
+  }
+  if(screen_.readyState > 0) screen_.currentTime = at;
+  else if(at) screen_.addEventListener("loadedmetadata", () => screen_.currentTime = at, {once:true});
+  draw();
+}
+function play(){ wanted = true; screen_.play().catch(() => {}); }
+function draw(){
+  const e = els[cur], t = screen_.currentTime || 0;
+  $("head").style.transform = `translateX(${e.offsetLeft + e.offsetWidth * Math.min(t / clips[cur].d, 1)}px)`;
+  $("nowTime").textContent = fmt(t) + " из " + fmt(clips[cur].d);
+}
+(function tick(){ if(!screen_.paused) draw(); requestAnimationFrame(tick); })();
+els.forEach((e, i) => e.setAttribute("aria-label", "Показать: " + clips[i].name));
+els.forEach((e, i) => e.addEventListener("click", ev => {
+  const r = e.getBoundingClientRect();
+  load(i, ev.detail ? (ev.clientX - r.left) / r.width * clips[i].d : 0); stopReels(); play();
+}));
+screen_.addEventListener("ended", () => { load((cur + 1) % clips.length); play(); });
+screen_.addEventListener("seeked", draw);
+screen_.addEventListener("play", () => $("pp").textContent = "Пауза");
+screen_.addEventListener("pause", () => $("pp").textContent = "Смотреть");
+$("pp").onclick = () => { if(screen_.paused){ stopReels(); play(); } else { wanted = false; screen_.pause(); } };
+$("snd").onclick = () => { screen_.muted = !screen_.muted; $("snd").textContent = screen_.muted ? "Включить звук" : "Выключить звук"; if(!screen_.muted){ stopReels(); play(); } };
+addEventListener("resize", draw);
+load(0);
+if(!matchMedia("(prefers-reduced-motion: reduce)").matches) play();
+new IntersectionObserver(([x]) => { if(!x.isIntersecting) screen_.pause(); else if(wanted && !document.querySelector(".reel.on")) screen_.play().catch(() => {}); }).observe(screen_);
+
+/* Ролики в разделах: по нажатию, со звуком, одновременно играет один */
+function stopReels(except){ document.querySelectorAll(".reel video").forEach(v => { if(v !== except) v.pause(); }); }
+document.querySelectorAll(".reel").forEach(box => {
+  const v = document.createElement("video"), b = document.createElement("button");
+  v.src = "media/" + box.dataset.src + ".mp4"; v.poster = "media/" + box.dataset.src + ".jpg"; v.preload = "none"; v.playsInline = true;
+  b.type = "button"; b.className = "play"; b.innerHTML = "<span>Смотреть</span>"; b.setAttribute("aria-label", "Смотреть: " + box.dataset.name);
+  b.onclick = () => { screen_.pause(); stopReels(v); box.classList.add("on"); v.controls = true; v.play(); v.focus(); };
+  v.addEventListener("play", () => { screen_.pause(); stopReels(v); });
+  v.addEventListener("ended", () => { box.classList.remove("on"); v.controls = false; v.load(); });
+  box.append(v, b);
+});
+</script>
+</body>
+</html>
