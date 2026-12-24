@@ -86,6 +86,17 @@ section{padding-block:clamp(72px,10vw,140px) 0}
 .case .btn{background:var(--white);color:var(--ink);margin-top:30px}
 .todo{display:inline-block;margin-top:30px;padding:12px 18px;border:2px dashed currentColor;border-radius:4px;font-weight:600}
 
+/* аккаунты */
+.lead{max-width:34em;margin-top:22px;color:var(--soft);font-size:19px}
+.accounts{list-style:none;padding:0;margin-top:36px}
+.accounts li+li{border-top:2px solid var(--panel)}
+.accounts a{display:grid;grid-template-columns:1.1fr 1.4fr 170px;gap:8px 28px;align-items:baseline;padding-block:20px;text-decoration:none}
+.accounts b{font:800 clamp(38px,4vw,56px)/.95 var(--display)}
+.accounts span{color:var(--soft)}
+.accounts em{justify-self:start;font-style:normal;font-weight:600;text-decoration:underline;text-underline-offset:5px}
+@media(hover:hover){.accounts a:hover b{color:var(--head)}}
+@media(max-width:700px){.accounts a{grid-template-columns:1fr}}
+
 /* услуги и порядок */
 .split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(40px,7vw,110px)}
 .list{list-style:none;padding:0;margin-top:36px}
@@ -195,6 +206,16 @@ ol.list li::before{content:counter(n);font:800 36px/.92 var(--display);color:var
     </div>
   </div>
 </div>
+
+<section id="accounts" class="wrap">
+  <h2>Вёл Instagram</h2>
+  <p class="lead">Аккаунты, с которыми я работал. Откройте их и посмотрите, что можно сделать для вашего бизнеса.</p>
+  <ul class="accounts">
+    <li><a href="https://www.instagram.com/mbhome.by/" target="_blank" rel="noopener"><b>ModBel Home</b><span>Кухни и корпусная мебель на заказ</span><em>@mbhome.by</em></a></li>
+    <li><a href="https://www.instagram.com/atmosferaminsk/" target="_blank" rel="noopener"><b>«Атмосфера»</b><span>Школа вокала</span><em>@atmosferaminsk</em></a></li>
+    <li><a href="https://www.instagram.com/gimnastkaminsk/" target="_blank" rel="noopener"><b>GimnastkaMinsk</b><span>Школа художественной гимнастики</span><em>@gimnastkaminsk</em></a></li>
+  </ul>
+</section>
 
 <section id="services" class="wrap split">
   <div>
