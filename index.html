@@ -5,320 +5,280 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Рилсы и сайты для бизнеса в Минске</title>
 <meta name="description" content="Рилсы и сайты для бизнеса в Минске: съёмка, монтаж, графика и сайт под вашу задачу.">
-<!-- Если адрес сайта другой, замените его в двух строках ниже -->
+<meta name="theme-color" content="#171b26">
 <meta property="og:url" content="https://a-kibl.github.io/">
 <meta property="og:image" content="https://a-kibl.github.io/media/preview.jpg">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Рилсы и сайты для бизнеса">
 <meta property="og:description" content="Минск. Съёмка, монтаж, графика и сайты под задачу заказчика.">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%231C2230'/><rect x='15' width='3' height='32' fill='%23E5352B'/></svg>">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%23171b26'/><path d='M12 9l11 7-11 7z' fill='%23e8eaef'/></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Sofia+Sans:wght@400;600&family=Sofia+Sans+Extra+Condensed:wght@700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Sofia+Sans:wght@400;500;600&family=Sofia+Sans+Extra+Condensed:wght@800;900&display=swap" rel="stylesheet">
 <style>
 :root{
-  --desk:#E4E8EB; --panel:#D2D8DD; --ink:#1C2230; --soft:#4C5565; --head:#E5352B; --blue:#1726EB; --white:#fff;
+  --bg:#151924; --panel:#222735; --line:#3a4152; --text:#e9ebf0; --soft:#a9b0bf;
+  --silver:linear-gradient(105deg,#a4a8b2 0%,#f4f5f7 42%,#c3c6ce 70%,#8f949f 100%);
   --display:"Sofia Sans Extra Condensed","Arial Narrow",sans-serif;
-  --text:"Sofia Sans",system-ui,sans-serif;
-  --pad:clamp(20px,4vw,56px);
+  --body:"Sofia Sans",system-ui,sans-serif;
+  --r:14px;
 }
 *{box-sizing:border-box;margin:0}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{background:var(--desk);color:var(--ink);font:400 18px/1.5 var(--text)}
-a{color:inherit}
-button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;touch-action:manipulation}
-:focus-visible{outline:3px solid var(--head);outline-offset:3px}
-.wrap{max-width:1400px;margin-inline:auto;padding-inline:var(--pad)}
-h1,h2,h3{font-family:var(--display);font-weight:800;line-height:.92;text-wrap:balance}
-h2{font-size:clamp(44px,6vw,84px)}
-.btn{display:inline-flex;align-items:center;min-height:52px;padding:0 26px;background:var(--ink);color:var(--white);font-weight:600;text-decoration:none;border-radius:4px}
-@media(hover:hover){.btn:hover{background:var(--head)}}
-
-/* шапка */
-.top{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-block:18px}
-.top b{font-weight:600}
-.top nav{display:flex;gap:clamp(16px,2.4vw,34px)}
-.top nav a{text-decoration:none;padding-block:10px}
-@media(hover:hover){.top nav a:hover{text-decoration:underline;text-underline-offset:5px}}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;scroll-padding-top:24px}
+body{background:var(--bg);color:var(--text);font:400 17px/1.5 var(--body);overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;text-align:left;touch-action:manipulation}
+ul,ol{list-style:none;padding:0}
+img,video{display:block;max-width:100%}
+svg{fill:none;stroke:currentColor;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round}
+:focus-visible{outline:2px solid #fff;outline-offset:4px}
+.wrap{width:min(1240px,100% - 2*clamp(18px,4vw,48px));margin-inline:auto}
+section{padding-top:clamp(56px,7vw,92px)}
+h2{font:600 clamp(23px,2.2vw,30px)/1.2 var(--body);margin-bottom:24px}
+h3{font-weight:600;font-size:18px;line-height:1.3}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:14px;min-height:52px;padding:0 24px;border-radius:6px;background:var(--silver);color:#171b26;font-weight:600;white-space:nowrap;transition:filter .2s}
+.btn svg{width:18px;height:18px;stroke-width:1.8}
+.panel{background:linear-gradient(160deg,#2a3040,#1e2330);border:1px solid var(--line);border-radius:var(--r)}
 
 /* первый экран */
-.hero{display:grid;grid-template-columns:1fr auto;gap:clamp(24px,5vw,80px);align-items:end;padding-top:12px}
-.hero h1{font-size:clamp(68px,11.4vw,176px);letter-spacing:-.01em}
-.hero p{max-width:34em;margin:26px 0 30px;font-size:clamp(18px,1.5vw,21px);color:var(--soft)}
-.monitor{position:relative;height:min(58vh,560px);min-height:400px;aspect-ratio:9/16;background:var(--ink);overflow:hidden;border-radius:4px}
-.monitor video{width:100%;height:100%;object-fit:cover;display:block}
-.monitor .ctl{position:absolute;inset:auto 0 0;display:flex;justify-content:space-between;padding:10px}
-.ctl button{min-height:44px;padding:0 14px;background:rgba(28,34,48,.82);color:var(--white);font-size:15px;font-weight:600;border-radius:4px}
+.hero{position:relative;overflow:clip;background:linear-gradient(transparent 62%,var(--bg) 97%),radial-gradient(60% 75% at 70% 42%,#4b5163 0%,#2a2f3e 48%,transparent 100%)}
+.hero .wrap{position:relative;min-height:clamp(620px,56vw,780px);display:flex;flex-direction:column}
+.top{position:relative;z-index:4;display:flex;align-items:center;justify-content:space-between;gap:20px;padding-block:22px}
+.top b{font-weight:600;font-size:18px}
+.top nav{display:flex;align-items:center;gap:clamp(18px,2.6vw,36px)}
+.top nav a:not(.btn){padding-block:12px}
+.top .btn{min-height:44px;border-radius:99px;padding-inline:22px}
+.copy{position:relative;z-index:3;margin-block:auto;padding-block:20px 72px;pointer-events:none}
+.copy>*{pointer-events:auto}
+h1{font:900 clamp(92px,16.2vw,228px)/.8 var(--display);text-transform:uppercase;letter-spacing:-.012em;pointer-events:none}
+h1 span{display:block;width:max-content;background:linear-gradient(100deg,#8d919c 0%,#eceef1 60%,#b4b8c1 100%);-webkit-background-clip:text;background-clip:text;color:transparent;padding-top:.24em;margin-top:-.15em}
+h1 span+span{background-image:linear-gradient(100deg,#fff 20%,#c9ccd3 100%)}
+.copy p{max-width:25em;margin:26px 0 28px;font-size:19px;color:#d3d7df}
+.acts{display:flex;flex-wrap:wrap;align-items:center;gap:12px 28px}
+.plain{min-height:48px;display:inline-flex;align-items:center;border-bottom:1px solid transparent}
+.person{position:absolute;z-index:2;right:0;top:0;height:100%;aspect-ratio:1086/1448;-webkit-mask:linear-gradient(90deg,transparent 0,#000 14%,#000 78%,transparent),linear-gradient(transparent 0,#000 13%,#000 66%,transparent 97%);-webkit-mask-composite:source-in;mask:linear-gradient(90deg,transparent 0,#000 14%,#000 78%,transparent),linear-gradient(transparent 0,#000 13%,#000 66%,transparent 97%);mask-composite:intersect}
+.person img{width:100%;height:100%;object-fit:cover}
+.from{position:absolute;z-index:4;right:0;bottom:64px;text-align:right;font-size:15px;line-height:1.35;color:var(--soft);min-height:48px}
+.from strong{display:block;font:800 30px/1 var(--display);color:var(--text)}
 
-/* таймлайн */
-.timeline{margin-top:30px}
-.now{display:flex;justify-content:space-between;gap:20px;font-size:16px;margin-bottom:10px;font-variant-numeric:tabular-nums}
-.now b{font-weight:600}
-.track{position:relative;display:flex;gap:3px;padding-block:8px;background:var(--panel);cursor:pointer;touch-action:pan-y}
-.clip{flex:var(--s) 1 0;min-width:0;text-align:left;padding:0;overflow:hidden;background:var(--c);color:var(--t);border-radius:3px}
-.clip i{display:block;height:clamp(64px,8vw,104px);background:var(--img) left/auto 100% repeat-x}
-.clip span{display:block;padding:6px 10px;font-size:15px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-height:34px}
-.playhead{position:absolute;top:0;bottom:0;left:0;width:3px;margin-left:-1px;background:var(--head);pointer-events:none;will-change:transform}
-.playhead::before{content:"";position:absolute;top:0;left:-6px;border:7.5px solid transparent;border-top:11px solid var(--head);border-bottom:0}
+/* цифры */
+.stats{position:relative;z-index:4;margin-top:-28px;display:grid;grid-template-columns:repeat(4,1fr);padding-block:30px}
+.stats li{text-align:center;padding-inline:14px}
+.stats li+li{border-left:1px solid var(--line)}
+.stats svg{width:26px;height:26px;margin:0 auto 8px;display:block;color:#d5d8df}
+.stats b{display:block;font-weight:400;font-size:50px;line-height:1.1}
+.stats span{color:var(--soft);font-size:16px}
 
 /* работы */
-section{padding-block:clamp(72px,10vw,140px) 0}
-.works{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(16px,2vw,28px);margin-top:44px}
-.reel{position:relative;aspect-ratio:9/16;background:var(--ink);overflow:hidden;border-radius:4px}
-.reel video{width:100%;height:100%;object-fit:cover;display:block}
-.reel .play{position:absolute;inset:0;width:100%;display:flex;align-items:flex-end;padding:14px}
-.reel .play span{min-height:44px;display:inline-flex;align-items:center;gap:10px;padding:0 16px;background:var(--white);color:var(--ink);font-weight:600;font-size:16px;border-radius:4px}
-.reel .play span::before{content:"";border:6px solid transparent;border-left:10px solid var(--head);border-right:0}
-.reel.on .play{display:none}
-.work h3{font-size:34px;margin:18px 0 8px}
-.work p{color:var(--soft);font-size:17px}
+.works{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.card{position:relative;display:block;width:100%;aspect-ratio:4/5;overflow:hidden;border:1px solid #586074;border-radius:var(--r);background:#1b1f2a}
+.card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.card::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 45%,#10131cf2 90%)}
+.cap{position:absolute;z-index:2;left:18px;right:78px;bottom:18px}
+.cap b{display:block;font-weight:600;font-size:21px;line-height:1.15}
+.cap span{display:block;margin-top:6px;font-size:15px;line-height:1.35;color:#cbd0da}
+.go{position:absolute;z-index:2;right:16px;bottom:18px;width:46px;height:46px;border:1px solid #e9ebf0;border-radius:50%;display:grid;place-items:center;background:#151924a6;transition:background .2s,color .2s}
+.go svg{width:18px;height:18px}
+.go .tri{fill:currentColor;stroke:none}
 
 /* прачечная */
-.case{background:var(--blue);color:var(--white);margin-top:clamp(72px,10vw,140px);padding-block:clamp(56px,8vw,110px)}
-.case .intro{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,80px)}
-.case p{max-width:34em;font-size:19px}
-.case p+p{margin-top:14px}
-.case .row{display:flex;gap:clamp(14px,2vw,28px);margin-top:clamp(36px,5vw,64px)}
-.shot{flex:1.6 1 0;min-width:0;border-radius:4px;overflow:hidden}
-.shot img{display:block;width:100%;height:100%;object-fit:cover}
-.case .reel{flex:.5625 1 0;min-width:0}
-.case .btn{background:var(--white);color:var(--ink);margin-top:30px}
-.todo{display:inline-block;margin-top:30px;padding:12px 18px;border:2px dashed currentColor;border-radius:4px;font-weight:600}
+.case{display:grid;grid-template-columns:1.9fr 1fr 1fr;gap:16px}
+.case .card{aspect-ratio:auto;height:clamp(330px,33vw,430px)}
+.case .site img{object-position:top;object-fit:contain;background:#05060f}
+.case .site::after{background:linear-gradient(transparent 55%,#10131c 82%)}
+.note{max-width:44em;margin:-10px 0 26px;color:var(--soft)}
 
-/* аккаунты */
-.lead{max-width:34em;margin-top:22px;color:var(--soft);font-size:19px}
-.accounts{list-style:none;padding:0;margin-top:36px}
-.accounts li+li{border-top:2px solid var(--panel)}
-.accounts a{display:grid;grid-template-columns:1.1fr 1.4fr 170px;gap:8px 28px;align-items:baseline;padding-block:20px;text-decoration:none}
-.accounts b{font:800 clamp(38px,4vw,56px)/.95 var(--display)}
-.accounts span{color:var(--soft)}
-.accounts em{justify-self:start;font-style:normal;font-weight:600;text-decoration:underline;text-underline-offset:5px}
-@media(hover:hover){.accounts a:hover b{color:var(--head)}}
-@media(max-width:700px){.accounts a{grid-template-columns:1fr}}
+/* услуги и аккаунты */
+.two{display:grid;grid-template-columns:1.45fr 1fr;gap:clamp(32px,5vw,68px)}
+.skills{display:grid;grid-template-columns:1fr 1fr;gap:32px 34px}
+.skills li{display:grid;grid-template-columns:36px 1fr;gap:16px}
+.skills svg{width:34px;height:34px;color:#d5d8df}
+.skills p,.steps p{margin-top:5px;font-size:16px;line-height:1.45;color:var(--soft)}
+.acc{overflow:hidden}
+.acc li+li{border-top:1px solid var(--line)}
+.acc a{display:grid;grid-template-columns:1fr auto;align-items:center;gap:14px;padding:19px 20px;transition:background .2s}
+.acc b{display:block;font-weight:600;font-size:18px}
+.acc span{font-size:16px;color:var(--soft)}
+.acc svg{width:20px;height:20px}
 
-/* услуги и порядок */
-.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(40px,7vw,110px)}
-.list{list-style:none;padding:0;margin-top:36px}
-.list li{padding-block:18px}
-.list li+li{border-top:2px solid var(--panel)}
-.list h3{font-size:36px;margin-bottom:6px}
-.list p{color:var(--soft)}
-ol.list{counter-reset:n}
-ol.list li{counter-increment:n;display:grid;grid-template-columns:52px 1fr}
-ol.list li::before{content:counter(n);font:800 36px/.92 var(--display);color:var(--head)}
+/* порядок работы */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);padding:30px 8px}
+.steps li{padding-inline:22px}
+.steps li+li{border-left:1px solid var(--line)}
+.steps svg{width:30px;height:30px;margin-bottom:16px;color:#d5d8df}
 
 /* контакты */
-.contact{padding-bottom:clamp(64px,8vw,110px)}
-.contact h2{font-size:clamp(56px,10vw,150px)}
-.contact p{max-width:34em;margin-top:22px;color:var(--soft);font-size:19px}
-.links{display:flex;flex-wrap:wrap;gap:14px}
-.links .btn{margin-top:30px}
+.cta{position:relative;overflow:hidden;display:grid;grid-template-columns:1.25fr 1fr .9fr;align-items:center;gap:clamp(24px,4vw,56px);padding:clamp(28px,4vw,48px);border:1px solid #7d8494;border-radius:var(--r);background:linear-gradient(112deg,#5b6070 0%,#343a49 18%,#d9dbe0 37%,#4a5060 45%,#1b202c 60%)}
+.cta h2{font:900 clamp(50px,5.4vw,78px)/.86 var(--display);text-transform:uppercase;margin:0;color:#fff;text-shadow:0 2px 18px #10131ccc}
+.cta p{margin-bottom:20px}
+.cta ul{border-left:1px solid var(--line);padding-left:clamp(20px,3vw,36px)}
+.cta li a{display:flex;align-items:center;gap:12px;min-height:46px;white-space:nowrap}
+.cta li svg{width:20px;height:20px;flex:none}
+footer{padding-block:28px 40px;color:var(--soft);font-size:15px}
 
-@media(max-width:900px){
-  .hero{grid-template-columns:1fr;gap:28px}
-  .monitor{height:auto;min-height:0;width:min(100%,360px);justify-self:center}
-  .hero h1{font-size:clamp(64px,20vw,120px)}
-  .works{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:calc(var(--pad)*-1);padding-inline:var(--pad);scroll-padding-inline:var(--pad)}
-  .work{flex:0 0 min(72vw,320px);scroll-snap-align:start}
-  .case .intro,.split{grid-template-columns:1fr}
-  .case .row{flex-wrap:wrap}
-  .shot{flex:1 0 100%}
-  .top nav a:not(:last-child){display:none}
+/* просмотр ролика */
+dialog{margin:auto;padding:0;border:0;background:none;color:var(--text);max-width:none;max-height:none}
+dialog::backdrop{background:#0b0d13e8}
+dialog video{height:min(82dvh,960px);max-width:92vw;aspect-ratio:9/16;background:#000;border-radius:12px}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:52px}
+.bar button{min-height:48px;padding-inline:12px}
+
+@media(hover:hover){
+  .btn:hover{filter:brightness(1.12)}
+  .plain:hover,.top nav a:not(.btn):hover{text-decoration:underline;text-underline-offset:6px}
+  .card:hover img{transform:scale(1.035)}
+  .card:hover .go{background:#e9ebf0;color:#151924}
+  .acc a:hover{background:#343b4d}
+  .cta li a:hover{text-decoration:underline;text-underline-offset:5px}
 }
-@media(max-width:600px){.clip span{display:none}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media(max-width:960px){
+  .works{grid-template-columns:1fr 1fr}
+  .case{grid-template-columns:1fr 1fr}
+  .case .site{grid-column:1/-1;height:auto;aspect-ratio:16/11}
+  .two{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr 1fr;row-gap:32px}
+  .steps li:nth-child(3){border-left:0}
+  .cta{grid-template-columns:1fr 1fr}
+  .cta h2{grid-column:1/-1}
+}
+@media(max-width:640px){
+  .top nav a:not(.btn){display:none}
+  .hero .wrap{min-height:0}
+  .copy{margin:0;padding:min(88vw,400px) 0 60px}
+  h1{font-size:27.5vw}
+  .person{-webkit-mask:linear-gradient(transparent 0,#000 12%,#000 58%,transparent 92%);mask:linear-gradient(transparent 0,#000 12%,#000 58%,transparent 92%)}
+  .copy p{margin-block:18px 22px;font-size:18px}
+  .person{height:min(122vw,560px);top:36px;right:50%;transform:translateX(50%)}
+  .from{display:none}
+  .stats{grid-template-columns:1fr 1fr;row-gap:26px}
+  .stats li:nth-child(3){border-left:0}
+  .works{gap:10px}
+  .works .card{aspect-ratio:9/14}
+  .cap{left:14px;right:14px;bottom:14px}
+  .cap b{font-size:19px}
+  .works .cap span{display:none}
+  .works .go,.case button .go{top:12px;right:12px;bottom:auto}
+  .case{gap:10px}
+  .case .site .cap{right:78px}
+  .skills{grid-template-columns:1fr;gap:26px}
+  .steps{grid-template-columns:1fr;padding:6px 22px;row-gap:0}
+  .steps li{display:grid;grid-template-columns:32px 1fr;gap:16px;padding:20px 0}
+  .steps li+li{border-left:0;border-top:1px solid var(--line)}
+  .cta{grid-template-columns:1fr;background:linear-gradient(150deg,#5b6070 0%,#343a49 12%,#c9ccd3 27%,#4a5060 36%,#1b202c 52%)}
+  .cta ul{border-left:0;padding-left:0}
+  .cta .btn{width:100%}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 </style>
 </head>
 <body>
 
-<header class="wrap top">
-  <b>Рилсы и сайты, Минск</b>
-  <nav aria-label="Разделы"><a href="#works">Работы</a><a href="#services">Услуги</a><a href="#contact">Написать</a></nav>
-</header>
+<div class="hero">
+  <div class="wrap">
+    <header class="top">
+      <b>Рилсы и сайты, Минск</b>
+      <nav aria-label="Разделы"><a href="#works">Работы</a><a href="#services">Услуги</a><a href="#steps">Как работаем</a><a class="btn" href="#contact">Написать</a></nav>
+    </header>
+    <div class="person"><img src="media/alexey.webp" width="1086" height="1448" alt="Алексей, портрет в профиль" fetchpriority="high"></div>
+    <div class="copy">
+      <h1><span>Рилсы</span> <span>и сайты</span></h1>
+      <p>Снимаем и монтируем видео, делаем графику и субтитры. Собираем сайты под задачу бизнеса.</p>
+      <div class="acts"><a class="btn" href="#works">Смотреть работы</a><a class="plain" href="#contact">Обсудить проект</a></div>
+    </div>
+    <p class="from"><strong>Алексей</strong>Монтаж и сайты</p>
+  </div>
+</div>
 
 <main>
-<div class="wrap">
-  <div class="hero">
-    <div>
-      <h1>Рилсы и сайты для бизнеса</h1>
-      <p>Снимаем и монтируем видео, делаем графику и субтитры. Собираем сайты под задачу заказчика.</p>
-      <a class="btn" href="#contact">Обсудить проект</a>
-    </div>
-    <div class="monitor">
-      <video id="screen" muted playsinline preload="auto" poster="media/brows.jpg" aria-label="Просмотр работ"></video>
-      <div class="ctl"><button id="pp" type="button">Смотреть</button><button id="snd" type="button">Включить звук</button></div>
-    </div>
-  </div>
-
-  <div class="timeline">
-    <div class="now"><b id="nowName">Студия бровей</b><span id="nowTime">0:00</span></div>
-    <div class="track" id="track">
-      <button class="clip" type="button" style="--s:17;--c:#56635A;--t:#fff;--img:url(media/brows-strip.jpg)"><i></i><span>Студия бровей</span></button>
-      <button class="clip" type="button" style="--s:35;--c:#F0EE7A;--t:#1C2230;--img:url(media/transfer-strip.jpg)"><i></i><span>Трансфер в Литву и Польшу</span></button>
-      <button class="clip" type="button" style="--s:59.2;--c:#1D4C16;--t:#fff;--img:url(media/expert-strip.jpg)"><i></i><span>Бухгалтерские услуги</span></button>
-      <button class="clip" type="button" style="--s:18.8;--c:#1726EB;--t:#fff;--img:url(media/laundry-strip.jpg)"><i></i><span>Прачечная</span></button>
-      <div class="playhead" id="head"></div>
-    </div>
-  </div>
-</div>
+<ul class="wrap panel stats" aria-label="Коротко о нас">
+  <li><svg viewBox="0 0 24 24"><rect x="5" y="2.5" width="14" height="19" rx="3"/><path d="M10 9v6l5-3z"/></svg><b>6</b><span>роликов на этой странице</span></li>
+  <li><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17 7h.01"/></svg><b>3</b><span>аккаунта Instagram вели</span></li>
+  <li><svg viewBox="0 0 24 24"><rect x="2.5" y="4" width="19" height="16" rx="2"/><path d="M2.5 9h19M6 6.5h.01"/></svg><b>1</b><span>сайт уже работает</span></li>
+  <li><svg viewBox="0 0 24 24"><circle cx="8.5" cy="8" r="3.5"/><path d="M2 20c0-4 3-6 6.500-6s6.500 2 6.500 6M15.500 4.800a3.500 3.500 0 010 6.400M18 14.600c2.500.8 4 2.700 4 5.400"/></svg><b>2</b><span>человека в команде</span></li>
+</ul>
 
 <section id="works" class="wrap">
-  <h2>Работы</h2>
+  <h2>Избранные работы</h2>
   <div class="works">
-    <article class="work">
-      <div class="reel" data-src="brows" data-name="Студия бровей"></div>
-      <h3>Студия бровей</h3>
-      <p>Процесс и результат за 17 секунд: крупные планы, экран из трёх частей, спокойный цвет.</p>
-    </article>
-    <article class="work">
-      <div class="reel" data-src="transfer" data-name="Трансфер"></div>
-      <h3>Трансфер в Литву и Польшу</h3>
-      <p>Реклама услуги. Маршрут рисуется на экране, удобства показаны иконками, в конце призыв оставить заявку.</p>
-    </article>
-    <article class="work">
-      <div class="reel" data-src="expert" data-name="Бухгалтерские услуги"></div>
-      <h3>Бухгалтерские услуги</h3>
-      <p>Эксперт говорит на камеру. Смена планов держит внимание, субтитры выделяют главную мысль.</p>
-    </article>
-    <article class="work">
-      <div class="reel" data-src="laundry" data-name="Прачечная"></div>
-      <h3>Прачечная «Стирай сам»</h3>
-      <p>Крупный текст в фирменном синем: ролик понятен даже без звука.</p>
-    </article>
+    <button class="card" type="button" data-src="brows" data-name="Студия бровей"><img src="media/brows.jpg" alt="" loading="lazy"><span class="cap"><b>Студия бровей</b><span>Процесс и результат за 17&nbsp;секунд</span></span><span class="go"><svg viewBox="0 0 24 24"><path class="tri" d="M8 5l12 7-12 7z"/></svg></span></button>
+    <button class="card" type="button" data-src="transfer" data-name="Трансфер в Литву и Польшу"><img src="media/cover-transfer.jpg" alt="" loading="lazy"><span class="cap"><b>Трансфер в Литву и&nbsp;Польшу</b><span>Маршрут рисуется прямо на&nbsp;экране</span></span><span class="go"><svg viewBox="0 0 24 24"><path class="tri" d="M8 5l12 7-12 7z"/></svg></span></button>
+    <button class="card" type="button" data-src="expert" data-name="Бухгалтерские услуги"><img src="media/cover-expert.jpg" alt="" loading="lazy"><span class="cap"><b>Бухгалтерские услуги</b><span>Эксперт на камеру, с&nbsp;субтитрами</span></span><span class="go"><svg viewBox="0 0 24 24"><path class="tri" d="M8 5l12 7-12 7z"/></svg></span></button>
+    <button class="card" type="button" data-src="laundry" data-name="Прачечная «Стирай сам»"><img src="media/cover-laundry.jpg" alt="" loading="lazy"><span class="cap"><b>Прачечная «Стирай&nbsp;сам»</b><span>Ролик понятен даже без звука</span></span><span class="go"><svg viewBox="0 0 24 24"><path class="tri" d="M8 5l12 7-12 7z"/></svg></span></button>
   </div>
 </section>
 
-<div class="case">
-  <div class="wrap">
-    <div class="intro">
-      <h2>Ролики и сайт в одном стиле</h2>
-      <div>
-        <p>Для прачечной «Стирай сам» в Минск-Мире мы сделали серию рилсов и сайт. Синий цвет, крупный шрифт и тон везде одни, поэтому реклама и сайт выглядят как одно целое.</p>
-        <p>На сайте можно сразу посчитать стоимость стирки, узнать часы работы и адрес.</p>
-        <div id="site"></div>
-      </div>
-    </div>
-    <div class="row">
-      <a class="shot" href="https://stiraysam.by/" target="_blank" rel="noopener"><img src="media/laundry-site.jpg" width="1280" height="800" loading="lazy" alt="Главный экран сайта прачечной «Стирай сам»"></a>
-      <div class="reel" data-src="laundry-inside" data-name="Прачечная внутри"></div>
-      <div class="reel" data-src="laundry-care" data-name="Чем стираем"></div>
-    </div>
+<section class="wrap">
+  <h2>Ролики и сайт в одном стиле</h2>
+  <p class="note">Для прачечной «Стирай сам» в Минск-Мире сделали серию рилсов и сайт. На сайте можно посчитать стоимость стирки, узнать часы работы и адрес.</p>
+  <div class="case">
+    <a class="card site" href="https://stiraysam.by/" target="_blank" rel="noopener"><img src="media/laundry-site.jpg" alt="Главный экран сайта прачечной" loading="lazy"><span class="cap"><b>Сайт прачечной</b><span>Открыть stiraysam.by</span></span><span class="go"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></span></a>
+    <button class="card" type="button" data-src="laundry-inside" data-name="Прачечная внутри"><img src="media/cover-inside.jpg" alt="" loading="lazy"><span class="cap"><b>Прачечная внутри</b></span><span class="go"><svg viewBox="0 0 24 24"><path class="tri" d="M8 5l12 7-12 7z"/></svg></span></button>
+    <button class="card" type="button" data-src="laundry-care" data-name="Чем стираем"><img src="media/cover-care.jpg" alt="" loading="lazy"><span class="cap"><b>Чем стираем</b></span><span class="go"><svg viewBox="0 0 24 24"><path class="tri" d="M8 5l12 7-12 7z"/></svg></span></button>
   </div>
-</div>
-
-<section id="accounts" class="wrap">
-  <h2>Вели Instagram</h2>
-  <p class="lead">Аккаунты, с которыми мы работали. Откройте их и посмотрите, что можно сделать для вашего бизнеса.</p>
-  <ul class="accounts">
-    <li><a href="https://www.instagram.com/mbhome.by/" target="_blank" rel="noopener"><b>ModBel Home</b><span>Кухни и корпусная мебель на заказ</span><em>@mbhome.by</em></a></li>
-    <li><a href="https://www.instagram.com/atmosferaminsk/" target="_blank" rel="noopener"><b>«Атмосфера»</b><span>Школа вокала</span><em>@atmosferaminsk</em></a></li>
-    <li><a href="https://www.instagram.com/gimnastkaminsk/" target="_blank" rel="noopener"><b>GimnastkaMinsk</b><span>Школа художественной гимнастики</span><em>@gimnastkaminsk</em></a></li>
-  </ul>
 </section>
 
-<section id="services" class="wrap split">
+<section id="services" class="wrap two">
   <div>
     <h2>Чем поможем</h2>
-    <ul class="list">
-      <li><h3>Монтаж</h3><p>Рилсы и короткие видео из вашего материала или нашей съёмки.</p></li>
-      <li><h3>Съёмка</h3><p>Процесс, интерьер, товар или эксперт на камеру.</p></li>
-      <li><h3>Графика</h3><p>Субтитры, титры, иконки и анимация в стиле вашего бренда.</p></li>
-      <li><h3>Instagram</h3><p>Можем сами выкладывать ролики и посты в ваш аккаунт.</p></li>
-      <li><h3>Сайт</h3><p>Соберём под вашу задачу, поможем с доменом, хостингом и публикацией.</p></li>
+    <ul class="skills">
+      <li><svg viewBox="0 0 24 24"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M8.500 8L20 18M8.500 16L20 6"/></svg><div><h3>Монтаж</h3><p>Рилсы и короткие видео из вашего материала или нашей съёмки.</p></div></li>
+      <li><svg viewBox="0 0 24 24"><rect x="2" y="6" width="14" height="12" rx="2"/><path d="M16 11l6-3.500v9L16 13"/></svg><div><h3>Съёмка</h3><p>Процесс, интерьер, товар или эксперт на камеру.</p></div></li>
+      <li><svg viewBox="0 0 24 24"><path d="M4 7V4h16v3M12 4v16M8.500 20h7"/></svg><div><h3>Графика</h3><p>Субтитры, титры, иконки и анимация в стиле вашего бренда.</p></div></li>
+      <li><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17 7h.01"/></svg><div><h3>Instagram</h3><p>Можем сами выкладывать ролики и посты в ваш аккаунт.</p></div></li>
+      <li><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8.500 21h7M12 17v4"/></svg><div><h3>Сайт</h3><p>Соберём под вашу задачу, поможем с доменом, хостингом и публикацией.</p></div></li>
     </ul>
   </div>
   <div>
-    <h2>Как работаем</h2>
-    <ol class="list">
-      <li><div><h3>Обсуждаем задачу</h3><p>Кому ролик, где он выйдет и что зритель должен сделать после просмотра.</p></div></li>
-      <li><div><h3>Собираем материал</h3><p>Присылаете своё видео или договариваемся о съёмке.</p></div></li>
-      <li><div><h3>Смотрим черновик</h3><p>Показываем первую версию, вы говорите, что поправить.</p></div></li>
-      <li><div><h3>Публикуем</h3><p>Отдаём готовые файлы или выкладываем всё сами: посты в Instagram, сайт в интернет. Как удобнее, обсудим.</p></div></li>
-    </ol>
+    <h2>Вели Instagram</h2>
+    <ul class="panel acc">
+      <li><a href="https://www.instagram.com/mbhome.by/" target="_blank" rel="noopener"><div><b>ModBel Home</b><span>Кухни и корпусная мебель на заказ</span></div><svg viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li>
+      <li><a href="https://www.instagram.com/atmosferaminsk/" target="_blank" rel="noopener"><div><b>«Атмосфера»</b><span>Школа вокала</span></div><svg viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li>
+      <li><a href="https://www.instagram.com/gimnastkaminsk/" target="_blank" rel="noopener"><div><b>GimnastkaMinsk</b><span>Школа художественной гимнастики</span></div><svg viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li>
+    </ul>
   </div>
 </section>
 
-<section id="contact" class="wrap contact">
-  <h2>Расскажите, что нужно сделать</h2>
-  <p>Напишите пару слов о вашем деле и пришлите пример ролика или сайта, который нравится.</p>
-  <div class="links" id="links"></div>
+<section id="steps" class="wrap">
+  <h2>Как работаем</h2>
+  <ol class="panel steps">
+    <li><svg viewBox="0 0 24 24"><path d="M4 4h16v12H10l-5 4v-4H4z"/></svg><div><h3>Обсуждаем задачу</h3><p>Кому ролик, где он выйдет и что должен сделать зритель.</p></div></li>
+    <li><svg viewBox="0 0 24 24"><path d="M3 6h6l2 2.500h10V19H3z"/></svg><div><h3>Собираем материал</h3><p>Присылаете своё видео или договариваемся о съёмке.</p></div></li>
+    <li><svg viewBox="0 0 24 24"><path d="M2 12s3.500-6.500 10-6.500S22 12 22 12s-3.500 6.500-10 6.500S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg><div><h3>Смотрим черновик</h3><p>Показываем первую версию, вы говорите, что поправить.</p></div></li>
+    <li><svg viewBox="0 0 24 24"><path d="M12 16V4M7 9l5-5 5 5M4 15v5h16v-5"/></svg><div><h3>Публикуем</h3><p>Отдаём готовые файлы или выкладываем всё сами.</p></div></li>
+  </ol>
+</section>
+
+<section id="contact" class="wrap">
+  <div class="cta">
+    <h2>Расскажите,<br>что нужно<br>сделать</h2>
+    <div><p>Напишите пару слов о вашем деле и пришлите пример ролика или сайта, который нравится.</p><a class="btn" href="https://www.instagram.com/a_kibl/" target="_blank" rel="noopener">Написать в Instagram</a></div>
+    <ul>
+      <li><a href="tel:+375293737199"><svg viewBox="0 0 24 24"><path d="M5 3h4l2 5-2.500 1.500a12 12 0 006 6L16 13l5 2v4a2 2 0 01-2 2A16 16 0 013 5a2 2 0 012-2z"/></svg>+375 29 373-71-99</a></li>
+      <li><a href="https://www.instagram.com/a_kibl/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></svg>@a_kibl</a></li>
+      <li><a href="https://www.instagram.com/rennakos/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></svg>@rennakos</a></li>
+    </ul>
+  </div>
 </section>
 </main>
+<footer class="wrap">Рилсы и сайты для бизнеса, Минск</footer>
 
+<dialog id="player" aria-labelledby="pname">
+  <div class="bar"><b id="pname"></b><button type="button" id="close">Закрыть</button></div>
+  <video id="pvideo" controls playsinline></video>
+</dialog>
 <script>
-/* ===== Сюда вписать контакты ===== */
-const CONTACTS = {
-  instagram: ["a_kibl", "rennakos"],   // имена аккаунтов без @
-  phone: "+375 29 373-71-99",       // например +375 29 000-00-00
-  laundrySite: "https://stiraysam.by/"  // адрес сайта прачечной, начиная с https://
-};
-
-const $ = id => document.getElementById(id);
-function link(box, text, href, todo){
-  const el = document.createElement(href ? "a" : "span");
-  el.className = href ? "btn" : "todo"; el.textContent = href ? text : todo;
-  if(href){ el.href = href; if(href.startsWith("http")){ el.target = "_blank"; el.rel = "noopener"; } }
-  box.append(el);
-}
-CONTACTS.instagram.forEach(n => link($("links"), "Instagram @" + n, "https://www.instagram.com/" + n + "/"));
-link($("links"), CONTACTS.phone, CONTACTS.phone && "tel:" + CONTACTS.phone.replace(/[^+\d]/g, ""), "Здесь будет телефон");
-link($("site"), "Открыть сайт прачечной", CONTACTS.laundrySite, "Здесь будет ссылка на сайт");
-
-/* Таймлайн первого экрана: ролики идут подряд, как в монтажной программе */
-const clips = [
-  {src:"brows", name:"Студия бровей", d:17},
-  {src:"transfer", name:"Трансфер в Литву и Польшу", d:35},
-  {src:"expert", name:"Бухгалтерские услуги", d:59.2},
-  {src:"laundry", name:"Прачечная «Стирай сам»", d:18.8}
-];
-const screen_ = $("screen"), track = $("track"), els = [...track.querySelectorAll(".clip")];
-let cur = -1, wanted = false;
-const fmt = s => Math.floor(s/60) + ":" + String(Math.floor(s%60)).padStart(2,"0");
-function load(i, at = 0){
-  if(i !== cur){
-    cur = i; screen_.poster = "media/" + clips[i].src + ".jpg"; screen_.src = "media/" + clips[i].src + ".mp4";
-    $("nowName").textContent = clips[i].name;
-    els.forEach((e, n) => e.setAttribute("aria-current", n === i));
-  }
-  if(screen_.readyState > 0) screen_.currentTime = at;
-  else if(at) screen_.addEventListener("loadedmetadata", () => screen_.currentTime = at, {once:true});
-  draw();
-}
-function play(){ wanted = true; screen_.play().catch(() => {}); }
-function draw(){
-  const e = els[cur], t = screen_.currentTime || 0;
-  $("head").style.transform = `translateX(${e.offsetLeft + e.offsetWidth * Math.min(t / clips[cur].d, 1)}px)`;
-  $("nowTime").textContent = fmt(t) + " из " + fmt(clips[cur].d);
-}
-(function tick(){ if(!screen_.paused) draw(); requestAnimationFrame(tick); })();
-els.forEach((e, i) => e.setAttribute("aria-label", "Показать: " + clips[i].name));
-els.forEach((e, i) => e.addEventListener("click", ev => {
-  const r = e.getBoundingClientRect();
-  load(i, ev.detail ? (ev.clientX - r.left) / r.width * clips[i].d : 0); stopReels(); play();
+const dlg = document.getElementById("player"), vid = document.getElementById("pvideo");
+document.querySelectorAll("[data-src]").forEach(b => b.addEventListener("click", () => {
+  document.getElementById("pname").textContent = b.dataset.name;
+  vid.poster = "media/" + b.dataset.src + ".jpg";
+  vid.src = "media/" + b.dataset.src + ".mp4";
+  dlg.showModal();
+  vid.play().catch(() => {});
 }));
-screen_.addEventListener("ended", () => { load((cur + 1) % clips.length); play(); });
-screen_.addEventListener("seeked", draw);
-screen_.addEventListener("play", () => $("pp").textContent = "Пауза");
-screen_.addEventListener("pause", () => $("pp").textContent = "Смотреть");
-$("pp").onclick = () => { if(screen_.paused){ stopReels(); play(); } else { wanted = false; screen_.pause(); } };
-$("snd").onclick = () => { screen_.muted = !screen_.muted; $("snd").textContent = screen_.muted ? "Включить звук" : "Выключить звук"; if(!screen_.muted){ stopReels(); play(); } };
-addEventListener("resize", draw);
-load(0);
-if(!matchMedia("(prefers-reduced-motion: reduce)").matches) play();
-new IntersectionObserver(([x]) => { if(!x.isIntersecting) screen_.pause(); else if(wanted && !document.querySelector(".reel.on")) screen_.play().catch(() => {}); }).observe(screen_);
-
-/* Ролики в разделах: по нажатию, со звуком, одновременно играет один */
-function stopReels(except){ document.querySelectorAll(".reel video").forEach(v => { if(v !== except) v.pause(); }); }
-document.querySelectorAll(".reel").forEach(box => {
-  const v = document.createElement("video"), b = document.createElement("button");
-  v.src = "media/" + box.dataset.src + ".mp4"; v.poster = "media/" + box.dataset.src + ".jpg"; v.preload = "none"; v.playsInline = true;
-  b.type = "button"; b.className = "play"; b.innerHTML = "<span>Смотреть</span>"; b.setAttribute("aria-label", "Смотреть: " + box.dataset.name);
-  b.onclick = () => { screen_.pause(); stopReels(v); box.classList.add("on"); v.controls = true; v.play(); v.focus(); };
-  v.addEventListener("play", () => { screen_.pause(); stopReels(v); });
-  v.addEventListener("ended", () => { box.classList.remove("on"); v.controls = false; v.load(); });
-  box.append(v, b);
-});
+document.getElementById("close").onclick = () => dlg.close();
+dlg.addEventListener("click", e => { if (e.target === dlg) dlg.close(); });
+dlg.addEventListener("close", () => { vid.pause(); vid.removeAttribute("src"); vid.load(); });
 </script>
 </body>
 </html>
